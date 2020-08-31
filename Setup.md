@@ -14,7 +14,7 @@ The easiest way to download the code would be to click on the 'Code' Button on t
 1. Open Terminal again. 
 2. Navigate to the folder where you stored the zip file like this  
 ```
-cd Documents\healthyventures\code
+cd Documents/healthyventures/code
 ls
 ```
 You should be able to see all the unziped files. 
