@@ -1,8 +1,9 @@
 # Python Install
 
-Download python from the [website](https://www.python.org/downloads/) and follow the instructions. 
-
-Open Terminal (cmd + spacebar and type 'Terminal'). A black window will open up on the screen. Type in 'python' and it should allow you to start typing in python commands. This means Python is installed. 
+1. Download python from the [website](https://www.python.org/downloads/) and follow the instructions. 
+2. Open Terminal (cmd + spacebar and type 'Terminal'). 
+3. A black window will open up on the screen. 
+4. Type in 'python' and it should allow you to start typing in python commands. This means Python is installed. 
 
 # Download the Code
 
