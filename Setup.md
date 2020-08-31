@@ -7,8 +7,21 @@
 
 # Download the Code
 
-The easiest way to download the code would be to click on the 'Code' Button on the top right corner of this [page](https://github.com/cbassem-collab/Snap-N-Go) and click on 'Download ZIP'. Store the file wherever you like. 
+The easiest way to download the code would be to click on the 'Code' Button on the top right corner of this [page](https://github.com/cbassem-collab/Snap-N-Go) and click on 'Download ZIP'. Store the file wherever you like. Unzip the folder. 
 
 # Python Setup
 
-Open Terminal again. 
+1. Open Terminal again. 
+2. Navigate to the folder where you stored the zip file like this  
+```
+cd Documents\healthyventures\code
+ls
+```
+You should be able to see all the unziped files. 
+3. Type in the following commands
+```
+pip3 install linkedin-api~=2.0.0a
+pip3 install pandas 
+```
+
+You're all set!
