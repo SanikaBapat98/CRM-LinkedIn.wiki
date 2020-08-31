@@ -23,6 +23,8 @@ You should be able to see all the unziped files.
 pip3 install linkedin-api~=2.0.0a
 pip3 install pandas 
 pip3 install openpyxl
+pip3 install bs4
+pip3 install lxml
 ```
 
 You're all set!
