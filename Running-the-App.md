@@ -17,3 +17,7 @@ Once you start the app you will have two options.
 1. This will look at data.csv (the same file as [this](https://docs.google.com/spreadsheets/d/1DzkjhABAqvMYHwUIfYeYPWI8x8ZEhLq9Zt-TNdjhbI8/edit?usp=sharing) but converted into csv format for convenience. 
 2. You will be able to enter the number of entries you want to search for as well as the starting point and ending point. 
 3. The app will prompt with directions.
+
+# 3. Stop App mid run
+
+Cntrl + c together in case you run into a big search that isn't ending soon.
