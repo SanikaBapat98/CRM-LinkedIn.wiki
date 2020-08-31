@@ -7,7 +7,7 @@
 
 # Download the Code
 
-The easiest way to download the code would be to click on the 'Code' Button on the top right corner of this [page](https://github.com/cbassem-collab/Snap-N-Go) and click on 'Download ZIP'. Store the file wherever you like. Unzip the folder. 
+The easiest way to download the code would be to click on the 'Code' Button on the top right corner of this [page](https://github.com/SanikaBapat98/CRM-LinkedIn) and click on 'Download ZIP'. Store the file wherever you like. Unzip the folder. 
 
 # Python Setup
 
